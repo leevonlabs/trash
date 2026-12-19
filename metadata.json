@@ -1,0 +1,6 @@
+{
+  "name": "Maison Verve — Hair, Color & Scalp Atelier",
+  "description": "Precision hair cutting, botanical dimensional color, and restorative scalp rituals in Kakinada, Andhra Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
